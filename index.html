@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endless Runner Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h2>ENDLESS RUNNER</h2>
+
+        <div class="score">
+            Score: <span id="score">0</span>
+        </div>
+
+        <div id="game">
+            <div class="road">
+                <div class="lane-line"></div>
+                <div class="lane-line"></div>
+            </div>
+
+            <div id="player">🏃</div>
+
+            <div id="objects"></div>
+
+            <div id="startScreen" class="overlay">
+                <h1>RUNNER GAME</h1>
+                <button id="startBtn">START GAME</button>
+            </div>
+
+            <div id="gameOver" class="overlay hidden">
+                <h1>GAME OVER!</h1>
+                <p>Your Score: <span id="finalScore">0</span></p>
+                <button id="restartBtn">RESTART</button>
+            </div>
+        </div>
+
+        <p class="controls">
+            ⬅️ ➡️ Move | ⬆️ Jump | ⬇️ Slide
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
